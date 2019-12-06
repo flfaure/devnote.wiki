@@ -1,4 +1,4 @@
-Update and upgrade `
-```bash
+Update and upgrade packages
+```Shell
 sudo apt update && sudo apt upgrade
 ```
