@@ -3,6 +3,11 @@ Prune origin branch
 git remote prune origin 
 ```
 
+Change origin URL
+```
+git remote set-url origin <url> 
+```
+
 Revert last commit solf
 ```
 git reset --soft HEAD~1
